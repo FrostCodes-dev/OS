@@ -54,7 +54,7 @@ Existing health apps assume the elderly will:
 - Remember a password
 - Navigate a dashboard designed for 25-year-olds
 
-**They won't.** The elderly already live inside one app they know: **Telegram / WhatsApp**.
+**They won't.** The elderly already live inside one app they know: **Telegram**.
 
 ---
 
@@ -706,7 +706,7 @@ git push origin feature/your-feature
 | **Jayesh** | AI backend · extraction · chat · safety rules | _[@handle]_ |
 | **Tony** | Memory & timeline · Supabase schema · data API | _[@handle]_ |
 | **Noor fathima** | Demo video· Presentation | _[@handle]_ |
-| **[enter your name!!]** | Demo video · Devfolio submission | _[@handle]_ |
+| **Frosty** | Presentation . Bot Tester | [_[@FrostCodes-dev]_(https://github.com/FrostCodes-dev)|
 
 Built at **HackOdisha 6.0** · December 12–14, 2026.
 
