@@ -702,7 +702,7 @@ git push origin feature/your-feature
 
 | Name | Role | GitHub |
 |---|---|---|
-| **Nazil** | Caregiver web page · design system · frontend architecture | [@nazil561](https://github.com/nazil561) |
+| **Mohamed** | Caregiver web page · design system · frontend architecture | [@nazil561](https://github.com/nazil561) |
 | **Jayesh** | AI backend · extraction · chat · safety rules | _[@handle]_ |
 | **Tony** | Memory & timeline · Supabase schema · data API | _[@handle]_ |
 | **Noor fathima** | Demo video· Presentation | _[@handle]_ |
