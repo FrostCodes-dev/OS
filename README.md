@@ -54,7 +54,7 @@ Existing health apps assume the elderly will:
 - Remember a password
 - Navigate a dashboard designed for 25-year-olds
 
-**They won't.** The elderly already live inside one app they know: **Telegram / WhatsApp**.
+**They won't.** The elderly already live inside one app they know: **Telegram**.
 
 ---
 
@@ -76,8 +76,8 @@ Existing health apps assume the elderly will:
 
 | Resource | Link |
 |---|---|
-| 📹 **Demo video** (2–3 min) | _[YouTube link]_ |
-| 🚀 **Live dashboard** | _[Vercel URL]_ |
+| 📹 **Demo video** (2–3 min) | https://youtu.be/6fBspNxbgU4?si=1SjDea2nKS4ASJmR |
+| 🚀 **Live dashboard** | https://caregiver-fawn.vercel.app/ |
 | 🤖 **Telegram bot** | [@Respite_care_bot](https://t.me/Respite_care_bot) |
 | 📦 **Devfolio submission** | _[Devfolio project URL]_ |
 
@@ -702,11 +702,11 @@ git push origin feature/your-feature
 
 | Name | Role | GitHub |
 |---|---|---|
-| **Nazil** | Caregiver web page · design system · frontend architecture | [@nazil561](https://github.com/nazil561) |
-| **Jayesh** | AI backend · extraction · chat · safety rules | _[@handle]_ |
+| **Mohamed** | Caregiver web page · design system · frontend architecture | [@nazil561](https://github.com/nazil561) |
+| **Jayesh** | AI backend · extraction · chat · safety rules | [@jayu2301](https://github.com/jayu2301) |
 | **Tony** | Memory & timeline · Supabase schema · data API | _[@handle]_ |
 | **Noor fathima** | Demo video· Presentation | _[@handle]_ |
-| **[enter your name!!]** | Demo video · Devfolio submission | _[@handle]_ |
+| **Frosty** | Presentation . Bot Tester | [_[@FrostCodes-dev]_(https://github.com/FrostCodes-dev)|
 
 Built at **HackOdisha 6.0** · December 12–14, 2026.
 
