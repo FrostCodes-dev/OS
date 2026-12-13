@@ -76,8 +76,8 @@ Existing health apps assume the elderly will:
 
 | Resource | Link |
 |---|---|
-| 📹 **Demo video** (2–3 min) | _[YouTube link]_ |
-| 🚀 **Live dashboard** | _[Vercel URL]_ |
+| 📹 **Demo video** (2–3 min) | https://youtu.be/6fBspNxbgU4?si=1SjDea2nKS4ASJmR |
+| 🚀 **Live dashboard** | https://caregiver-fawn.vercel.app/ |
 | 🤖 **Telegram bot** | [@Respite_care_bot](https://t.me/Respite_care_bot) |
 | 📦 **Devfolio submission** | _[Devfolio project URL]_ |
 
