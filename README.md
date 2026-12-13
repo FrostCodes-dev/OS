@@ -703,7 +703,7 @@ git push origin feature/your-feature
 | Name | Role | GitHub |
 |---|---|---|
 | **Mohamed** | Caregiver web page · design system · frontend architecture | [@nazil561](https://github.com/nazil561) |
-| **Jayesh** | AI backend · extraction · chat · safety rules | _[@handle]_ |
+| **Jayesh** | AI backend · extraction · chat · safety rules | [@jayu2301](https://github.com/jayu2301) |
 | **Tony** | Memory & timeline · Supabase schema · data API | _[@handle]_ |
 | **Noor fathima** | Demo video· Presentation | _[@handle]_ |
 | **Frosty** | Presentation . Bot Tester | [_[@FrostCodes-dev]_(https://github.com/FrostCodes-dev)|
