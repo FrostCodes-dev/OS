@@ -705,8 +705,8 @@ git push origin feature/your-feature
 | **Nazil** | Caregiver web page · design system · frontend architecture | [@nazil561](https://github.com/nazil561) |
 | **Jayesh** | AI backend · extraction · chat · safety rules | _[@handle]_ |
 | **Tony** | Memory & timeline · Supabase schema · data API | _[@handle]_ |
-| **[Teammate 4]** | Bot & server · Telegram integration · deployment | _[@handle]_ |
-| **[Teammate 5]** | Demo video · README · Devfolio submission | _[@handle]_ |
+| **Noor fathima** | Demo video· Presentation | _[@handle]_ |
+| **[enter your name!!]** | Demo video · Devfolio submission | _[@handle]_ |
 
 Built at **HackOdisha 6.0** · December 12–14, 2026.
 
